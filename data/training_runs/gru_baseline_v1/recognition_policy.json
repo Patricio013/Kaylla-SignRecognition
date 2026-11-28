@@ -1,0 +1,18 @@
+{
+  "min_score": 0.65,
+  "min_margin": 0.0,
+  "min_observed_fraction": 0.25,
+  "min_motion": 0.005,
+  "checkpoint_sha256": "fdc13b1071675033c9ad3dea7695227148b7d166c7d9d4b4f44ad3017a43fb25",
+  "feature_code_sha256": "4bad0c5e1b6ef91765c8a5b668aa40afbd77bc8939acac30b99ef7561a8d6954",
+  "validation": {
+    "min_score": 0.65,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 243,
+    "accuracy_accepted": 0.9012345679012346,
+    "coverage": 0.759375
+  },
+  "limitations": "Selected on the same development validation used for model selection. Does not establish open-set rejection or bare-hand accuracy."
+}

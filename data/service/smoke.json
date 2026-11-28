@@ -1,0 +1,20 @@
+{
+  "health": {
+    "experimental": true,
+    "model_id": "lsa64-gru-fdc13b107167",
+    "status": "ready"
+  },
+  "video": "054_008_005.mp4",
+  "response": {
+    "class_id": 54,
+    "experimental": true,
+    "label": "Aterrizar",
+    "message": "Palabra sugerida. Confirmá que coincida con tu seña.",
+    "model_id": "lsa64-gru-fdc13b107167",
+    "score": 0.9997844099998474,
+    "status": "recognized"
+  },
+  "vocabulary_count": 64,
+  "missing_video_status": 400,
+  "note": "One known development video; not a new accuracy evaluation."
+}

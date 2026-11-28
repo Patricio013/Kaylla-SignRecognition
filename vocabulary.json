@@ -1,0 +1,22 @@
+{
+  "source": "https://facundoq.github.io/datasets/lsa64/",
+  "note": "IDs y nombres ingleses del vocabulario publicado. Las etiquetas españolas son traducciones de Kaylla para el prototipo.",
+  "labels": [
+    [1,"Opaque","Opaco"], [2,"Red","Rojo"], [3,"Green","Verde"], [4,"Yellow","Amarillo"],
+    [5,"Bright","Brillante"], [6,"Light-blue","Celeste"], [7,"Colors","Colores"], [8,"Pink","Rosa"],
+    [9,"Women","Mujeres"], [10,"Enemy","Enemigo"], [11,"Son","Hijo"], [12,"Man","Hombre"],
+    [13,"Away","Lejos"], [14,"Drawer","Cajón"], [15,"Born","Nacer"], [16,"Learn","Aprender"],
+    [17,"Call","Llamar"], [18,"Skimmer","Espumadera"], [19,"Bitter","Amargo"], [20,"Sweet milk","Dulce de leche"],
+    [21,"Milk","Leche"], [22,"Water","Agua"], [23,"Food","Comida"], [24,"Argentina","Argentina"],
+    [25,"Uruguay","Uruguay"], [26,"Country","País"], [27,"Last name","Apellido"], [28,"Where","Dónde"],
+    [29,"Mock","Burlarse"], [30,"Birthday","Cumpleaños"], [31,"Breakfast","Desayuno"], [32,"Photo","Foto"],
+    [33,"Hungry","Hambre"], [34,"Map","Mapa"], [35,"Coin","Moneda"], [36,"Music","Música"],
+    [37,"Ship","Barco"], [38,"None","Ninguno"], [39,"Name","Nombre"], [40,"Patience","Paciencia"],
+    [41,"Perfume","Perfume"], [42,"Deaf","Sordo"], [43,"Trap","Trampa"], [44,"Rice","Arroz"],
+    [45,"Barbecue","Asado"], [46,"Candy","Caramelo"], [47,"Chewing-gum","Chicle"], [48,"Spaghetti","Espaguetis"],
+    [49,"Yogurt","Yogur"], [50,"Accept","Aceptar"], [51,"Thanks","Gracias"], [52,"Shut down","Apagar"],
+    [53,"Appear","Aparecer"], [54,"To land","Aterrizar"], [55,"Catch","Atrapar"], [56,"Help","Ayudar"],
+    [57,"Dance","Bailar"], [58,"Bathe","Bañarse"], [59,"Buy","Comprar"], [60,"Copy","Copiar"],
+    [61,"Run","Correr"], [62,"Realize","Darse cuenta"], [63,"Give","Dar"], [64,"Find","Encontrar"]
+  ]
+}

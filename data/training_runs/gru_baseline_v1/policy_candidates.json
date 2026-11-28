@@ -1,0 +1,290 @@
+[
+  {
+    "min_score": 0.6,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 255,
+    "accuracy_accepted": 0.8901960784313725,
+    "coverage": 0.796875
+  },
+  {
+    "min_score": 0.6,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 255,
+    "accuracy_accepted": 0.8901960784313725,
+    "coverage": 0.796875
+  },
+  {
+    "min_score": 0.6,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 255,
+    "accuracy_accepted": 0.8901960784313725,
+    "coverage": 0.796875
+  },
+  {
+    "min_score": 0.6,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 251,
+    "accuracy_accepted": 0.8924302788844621,
+    "coverage": 0.784375
+  },
+  {
+    "min_score": 0.65,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 243,
+    "accuracy_accepted": 0.9012345679012346,
+    "coverage": 0.759375
+  },
+  {
+    "min_score": 0.65,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 243,
+    "accuracy_accepted": 0.9012345679012346,
+    "coverage": 0.759375
+  },
+  {
+    "min_score": 0.65,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 243,
+    "accuracy_accepted": 0.9012345679012346,
+    "coverage": 0.759375
+  },
+  {
+    "min_score": 0.65,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 243,
+    "accuracy_accepted": 0.9012345679012346,
+    "coverage": 0.759375
+  },
+  {
+    "min_score": 0.7,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 235,
+    "accuracy_accepted": 0.9106382978723404,
+    "coverage": 0.734375
+  },
+  {
+    "min_score": 0.7,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 235,
+    "accuracy_accepted": 0.9106382978723404,
+    "coverage": 0.734375
+  },
+  {
+    "min_score": 0.7,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 235,
+    "accuracy_accepted": 0.9106382978723404,
+    "coverage": 0.734375
+  },
+  {
+    "min_score": 0.7,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 235,
+    "accuracy_accepted": 0.9106382978723404,
+    "coverage": 0.734375
+  },
+  {
+    "min_score": 0.75,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 223,
+    "accuracy_accepted": 0.9282511210762332,
+    "coverage": 0.696875
+  },
+  {
+    "min_score": 0.75,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 223,
+    "accuracy_accepted": 0.9282511210762332,
+    "coverage": 0.696875
+  },
+  {
+    "min_score": 0.75,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 223,
+    "accuracy_accepted": 0.9282511210762332,
+    "coverage": 0.696875
+  },
+  {
+    "min_score": 0.75,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 223,
+    "accuracy_accepted": 0.9282511210762332,
+    "coverage": 0.696875
+  },
+  {
+    "min_score": 0.8,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 211,
+    "accuracy_accepted": 0.9478672985781991,
+    "coverage": 0.659375
+  },
+  {
+    "min_score": 0.8,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 211,
+    "accuracy_accepted": 0.9478672985781991,
+    "coverage": 0.659375
+  },
+  {
+    "min_score": 0.8,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 211,
+    "accuracy_accepted": 0.9478672985781991,
+    "coverage": 0.659375
+  },
+  {
+    "min_score": 0.8,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 211,
+    "accuracy_accepted": 0.9478672985781991,
+    "coverage": 0.659375
+  },
+  {
+    "min_score": 0.85,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 197,
+    "accuracy_accepted": 0.949238578680203,
+    "coverage": 0.615625
+  },
+  {
+    "min_score": 0.85,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 197,
+    "accuracy_accepted": 0.949238578680203,
+    "coverage": 0.615625
+  },
+  {
+    "min_score": 0.85,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 197,
+    "accuracy_accepted": 0.949238578680203,
+    "coverage": 0.615625
+  },
+  {
+    "min_score": 0.85,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 197,
+    "accuracy_accepted": 0.949238578680203,
+    "coverage": 0.615625
+  },
+  {
+    "min_score": 0.9,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 170,
+    "accuracy_accepted": 0.9705882352941176,
+    "coverage": 0.53125
+  },
+  {
+    "min_score": 0.9,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 170,
+    "accuracy_accepted": 0.9705882352941176,
+    "coverage": 0.53125
+  },
+  {
+    "min_score": 0.9,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 170,
+    "accuracy_accepted": 0.9705882352941176,
+    "coverage": 0.53125
+  },
+  {
+    "min_score": 0.9,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 170,
+    "accuracy_accepted": 0.9705882352941176,
+    "coverage": 0.53125
+  },
+  {
+    "min_score": 0.95,
+    "min_margin": 0.0,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 137,
+    "accuracy_accepted": 1.0,
+    "coverage": 0.428125
+  },
+  {
+    "min_score": 0.95,
+    "min_margin": 0.1,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 137,
+    "accuracy_accepted": 1.0,
+    "coverage": 0.428125
+  },
+  {
+    "min_score": 0.95,
+    "min_margin": 0.2,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 137,
+    "accuracy_accepted": 1.0,
+    "coverage": 0.428125
+  },
+  {
+    "min_score": 0.95,
+    "min_margin": 0.3,
+    "min_observed_fraction": 0.25,
+    "min_motion": 0.005,
+    "accepted": 137,
+    "accuracy_accepted": 1.0,
+    "coverage": 0.428125
+  }
+]

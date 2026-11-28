@@ -1,0 +1,18 @@
+{
+  "path": "025_008_001.mp4",
+  "split": "validation",
+  "class_id": 25,
+  "class_index": 24,
+  "signer_id": 8,
+  "frames": 122,
+  "source_sha256": "907b69f03a901a611774424cd43779fbeb39f876a78ea402fd3dc008e2c4eb41",
+  "fingerprint": "efdce63427aa695e856bb76db6e6b12600ab50bf54db570ce9d6a4c85162190c",
+  "sequence_sha256": "1c194c33035637fb85b2eaed79567d8a157f5b582e5f163e174fb62731eab073",
+  "raw_sha256": "ed9c873a720c38c17f8c69c43a776eb152c997d74e7a32b20b6a56ae9d08dd49",
+  "elapsed_seconds": 5.548781700024847,
+  "raw_bytes": 58243,
+  "sequence_bytes": 16635,
+  "any_hand_fraction_full": 0.9918032786885246,
+  "all_missing_sequence": false,
+  "reused": false
+}

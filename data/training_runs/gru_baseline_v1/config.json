@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "max_epochs": 35,
+  "patience": 7,
+  "batch_size": 64,
+  "hidden_size": 64,
+  "architecture": "bidirectional GRU; observed-frame mean/max pooling",
+  "selection": "highest macro F1 on all 320 validation clips, including empty clips",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "class_weights": "inverse usable training count, mean normalized to one",
+  "augmentation": "swap both slots for the entire clip with probability 0.5; no spatial mirroring",
+  "train_clips_used": 2205,
+  "train_empty_excluded": 35,
+  "validation_clips": 320,
+  "torch": "2.13.0+cpu",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "input_manifest_sha256": "93b3a990e9e3280decb4feb7e5939d1f21b40944cdf28cb3ecf04607d31b6272",
+  "source_code_sha256": {
+    "sign_features.py": "4bad0c5e1b6ef91765c8a5b668aa40afbd77bc8939acac30b99ef7561a8d6954",
+    "sign_model.py": "75236e5232949635a64b36c6bec34f70b417b0cbed12e9feebad078391ebca92",
+    "train_baseline.py": "d40ff325a1f4f8b243a5fb64b09cd37102d5ebc45461d258f03946a2a4d88602"
+  }
+}

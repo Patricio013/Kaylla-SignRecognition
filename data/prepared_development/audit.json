@@ -1,0 +1,23 @@
+{
+  "verified_videos": 2560,
+  "reused_files_this_run": 32,
+  "estimates": {
+    "train": {
+      "videos": 2240,
+      "frames": 290340,
+      "estimated_seconds_total": 13572.18458449957,
+      "estimated_seconds_remaining": 0.0,
+      "estimated_raw_bytes": 144069237.0,
+      "estimated_sequence_bytes": 38020599.0
+    },
+    "validation": {
+      "videos": 320,
+      "frames": 37980,
+      "estimated_seconds_total": 1809.3417887993855,
+      "estimated_seconds_remaining": 0.0,
+      "estimated_raw_bytes": 16659735.0,
+      "estimated_sequence_bytes": 4791949.0
+    }
+  },
+  "estimate_limitations": "Full development dataset processed; values describe measured extraction, not an extrapolation. Excludes model training and test."
+}

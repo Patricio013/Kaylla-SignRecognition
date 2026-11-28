@@ -1,0 +1,767 @@
+{
+  "verified_validation_clips": 320,
+  "correct": 249,
+  "wrong_class": 57,
+  "abstentions_without_detection": 14,
+  "degenerate_scale_clips": [],
+  "missing_clips": [
+    {
+      "path": "029_005_001.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_005_002.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_005_005.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_007_002.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 7,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_007_004.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 7,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_007_005.mp4",
+      "split": "train",
+      "class_id": 29,
+      "signer_id": 7,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_001_004.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_001_005.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_006_001.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_006_002.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_006_003.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_006_004.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "033_006_005.mp4",
+      "split": "train",
+      "class_id": 33,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_001_001.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_001_002.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_001_003.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_001_004.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_001_005.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_003_001.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 3,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_003_002.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 3,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_003_003.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 3,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_003_005.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 3,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_005_002.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_005_004.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_005_005.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_006_002.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 6,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_007_002.mp4",
+      "split": "train",
+      "class_id": 40,
+      "signer_id": 7,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "053_005_001.mp4",
+      "split": "train",
+      "class_id": 53,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "053_005_002.mp4",
+      "split": "train",
+      "class_id": 53,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "053_005_005.mp4",
+      "split": "train",
+      "class_id": 53,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "059_003_005.mp4",
+      "split": "train",
+      "class_id": 59,
+      "signer_id": 3,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_001_001.mp4",
+      "split": "train",
+      "class_id": 62,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_001_003.mp4",
+      "split": "train",
+      "class_id": 62,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_001_004.mp4",
+      "split": "train",
+      "class_id": 62,
+      "signer_id": 1,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_005_001.mp4",
+      "split": "train",
+      "class_id": 62,
+      "signer_id": 5,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "014_008_001.mp4",
+      "split": "validation",
+      "class_id": 14,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "015_008_004.mp4",
+      "split": "validation",
+      "class_id": 15,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_008_001.mp4",
+      "split": "validation",
+      "class_id": 29,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_008_002.mp4",
+      "split": "validation",
+      "class_id": 29,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "029_008_003.mp4",
+      "split": "validation",
+      "class_id": 29,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "040_008_005.mp4",
+      "split": "validation",
+      "class_id": 40,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "044_008_001.mp4",
+      "split": "validation",
+      "class_id": 44,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "044_008_002.mp4",
+      "split": "validation",
+      "class_id": 44,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "044_008_003.mp4",
+      "split": "validation",
+      "class_id": 44,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "044_008_004.mp4",
+      "split": "validation",
+      "class_id": 44,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "044_008_005.mp4",
+      "split": "validation",
+      "class_id": 44,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_008_001.mp4",
+      "split": "validation",
+      "class_id": 62,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_008_002.mp4",
+      "split": "validation",
+      "class_id": 62,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    },
+    {
+      "path": "062_008_003.mp4",
+      "split": "validation",
+      "class_id": 62,
+      "signer_id": 8,
+      "all_missing": true,
+      "observed_frame_fraction": 0.0,
+      "palm_scale": 1.0,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "degenerate_scale": false
+    }
+  ],
+  "lowest_recall_classes": [
+    {
+      "class_id": 27,
+      "support": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class_id": 35,
+      "support": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class_id": 42,
+      "support": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class_id": 44,
+      "support": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class_id": 62,
+      "support": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class_id": 14,
+      "support": 5,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575
+    },
+    {
+      "class_id": 15,
+      "support": 5,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337
+    },
+    {
+      "class_id": 29,
+      "support": 5,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337
+    },
+    {
+      "class_id": 41,
+      "support": 5,
+      "precision": 0.25,
+      "recall": 0.2,
+      "f1": 0.22222222222222224
+    },
+    {
+      "class_id": 61,
+      "support": 5,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575
+    }
+  ]
+}

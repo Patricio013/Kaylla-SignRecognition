@@ -1,0 +1,18 @@
+{
+  "path": "064_007_004.mp4",
+  "split": "train",
+  "class_id": 64,
+  "class_index": 63,
+  "signer_id": 7,
+  "frames": 92,
+  "source_sha256": "0e01eba729e0ec0a3a7ddd90bcbbff51c8d96a72655ee43bc4b1e8ca4a4f816d",
+  "fingerprint": "efdce63427aa695e856bb76db6e6b12600ab50bf54db570ce9d6a4c85162190c",
+  "sequence_sha256": "ea523548b2ba6256d703fc47bb180f06208b4ebcf3184d078b94335c683becef",
+  "raw_sha256": "24d70611ff9aa0a13a149772f7f0bc3046a7e34087ab361e28a782f3b1a907bb",
+  "elapsed_seconds": 4.158675899961963,
+  "raw_bytes": 44938,
+  "sequence_bytes": 16676,
+  "any_hand_fraction_full": 1.0,
+  "all_missing_sequence": false,
+  "reused": false
+}

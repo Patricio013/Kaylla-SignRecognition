@@ -1,0 +1,11 @@
+path,signer_id,true_class_id,true_label,predicted_class_id,predicted_label,score,accepted_by_policy,rejection_reason
+001_009_001.mp4,9,1,Opaco,1,Opaco,0.6165,False,low_score
+007_009_005.mp4,9,7,Colores,12,Hombre,0.8709,False,insufficient_hands
+013_010_004.mp4,10,13,Lejos,13,Lejos,0.807,True,
+020_009_003.mp4,9,20,Dulce de leche,20,Dulce de leche,0.9973,True,
+026_010_002.mp4,10,26,País,26,País,0.9138,True,
+033_009_001.mp4,9,33,Hambre,33,Hambre,0.8108,False,insufficient_hands
+039_009_005.mp4,9,39,Nombre,39,Nombre,0.9823,True,
+045_010_004.mp4,10,45,Asado,45,Asado,0.8797,True,
+052_009_003.mp4,9,52,Apagar,52,Apagar,0.8982,True,
+058_010_002.mp4,10,58,Bañarse,58,Bañarse,0.7442,True,

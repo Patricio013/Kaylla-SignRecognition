@@ -1,0 +1,27 @@
+{
+  "verified_videos": 128,
+  "processed_frames": 15672,
+  "reference_frames": 3072,
+  "videos_without_detection_in_entire_video": [
+    {
+      "path": "014_008_001.mp4",
+      "split": "validation",
+      "class_id": 14
+    },
+    {
+      "path": "029_008_001.mp4",
+      "split": "validation",
+      "class_id": 29
+    },
+    {
+      "path": "044_008_001.mp4",
+      "split": "validation",
+      "class_id": 44
+    },
+    {
+      "path": "062_008_001.mp4",
+      "split": "validation",
+      "class_id": 62
+    }
+  ]
+}

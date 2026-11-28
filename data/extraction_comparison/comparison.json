@@ -1,0 +1,193 @@
+{
+  "baseline_config": {
+    "frames_per_video": 24,
+    "max_width": 960,
+    "confidence": 0.5,
+    "num_hands": 2,
+    "mediapipe": "1.1.1",
+    "opencv": "5.0.0",
+    "numpy": "2.5.4",
+    "model_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "sample_selection": "One repetition per class from rotating training signers and validation signer 8; no test videos."
+  },
+  "screen_classes": [
+    1,
+    9,
+    17,
+    25,
+    29,
+    35,
+    40,
+    43,
+    50,
+    57,
+    63,
+    64
+  ],
+  "screen": {
+    "baseline": {
+      "train": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.71875,
+        "expected_count": 0.4236111111111111,
+        "expected_stored_slots": 0.4131944444444444,
+        "two_hands_in_bilateral_classes": 0.2916666666666667,
+        "no_hand_videos": 1,
+        "slot_collisions": 3,
+        "median_inference_ms": 36.4542749885004,
+        "processed_frames": 288
+      },
+      "validation": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7534722222222222,
+        "expected_count": 0.4479166666666667,
+        "expected_stored_slots": 0.4444444444444444,
+        "two_hands_in_bilateral_classes": 0.1111111111111111,
+        "no_hand_videos": 1,
+        "slot_collisions": 1,
+        "median_inference_ms": 48.535674999584444,
+        "processed_frames": 288
+      }
+    },
+    "resolution_1280": {
+      "train": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7465277777777778,
+        "expected_count": 0.4513888888888889,
+        "expected_stored_slots": 0.4305555555555556,
+        "two_hands_in_bilateral_classes": 0.2916666666666667,
+        "no_hand_videos": 1,
+        "slot_collisions": 6,
+        "median_inference_ms": 14.23857499321457,
+        "processed_frames": 288
+      },
+      "validation": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7430555555555556,
+        "expected_count": 0.4409722222222222,
+        "expected_stored_slots": 0.4375,
+        "two_hands_in_bilateral_classes": 0.11805555555555555,
+        "no_hand_videos": 1,
+        "slot_collisions": 1,
+        "median_inference_ms": 17.376199990394525,
+        "processed_frames": 288
+      }
+    },
+    "confidence_030": {
+      "train": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7430555555555556,
+        "expected_count": 0.4236111111111111,
+        "expected_stored_slots": 0.4166666666666667,
+        "two_hands_in_bilateral_classes": 0.25,
+        "no_hand_videos": 0,
+        "slot_collisions": 2,
+        "median_inference_ms": 14.492550006252714,
+        "processed_frames": 288
+      },
+      "validation": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7708333333333334,
+        "expected_count": 0.4583333333333333,
+        "expected_stored_slots": 0.4583333333333333,
+        "two_hands_in_bilateral_classes": 0.10416666666666667,
+        "no_hand_videos": 1,
+        "slot_collisions": 0,
+        "median_inference_ms": 19.977775009465404,
+        "processed_frames": 288
+      }
+    },
+    "tracking_48": {
+      "train": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7743055555555556,
+        "expected_count": 0.4791666666666667,
+        "expected_stored_slots": 0.4548611111111111,
+        "two_hands_in_bilateral_classes": 0.3055555555555556,
+        "no_hand_videos": 0,
+        "slot_collisions": 7,
+        "median_inference_ms": 14.205075000063516,
+        "processed_frames": 732
+      },
+      "validation": {
+        "videos": 12,
+        "measured_frames": 288,
+        "any_hand": 0.7777777777777778,
+        "expected_count": 0.4930555555555556,
+        "expected_stored_slots": 0.4930555555555556,
+        "two_hands_in_bilateral_classes": 0.1597222222222222,
+        "no_hand_videos": 1,
+        "slot_collisions": 0,
+        "median_inference_ms": 15.52720001200214,
+        "processed_frames": 734
+      }
+    }
+  },
+  "selection_metric": "mean expected_stored_slots across train and validation; exploratory only",
+  "winner": "tracking_48",
+  "limitations": [
+    "Detection coverage is not landmark or recognition accuracy.",
+    "Lower thresholds may increase false detections; visual review required.",
+    "Expected hand count is a heuristic, including possible idle hands.",
+    "No bare-hand or mobile validation; no test videos used."
+  ],
+  "confirmation": {
+    "train": {
+      "videos": 64,
+      "measured_frames": 1536,
+      "any_hand": 0.8860677083333334,
+      "expected_count": 0.7063802083333334,
+      "expected_stored_slots": 0.6979166666666666,
+      "two_hands_in_bilateral_classes": 0.3768939393939394,
+      "no_hand_videos": 0,
+      "slot_collisions": 38,
+      "median_inference_ms": 16.134149991557933,
+      "processed_frames": 4034
+    },
+    "validation": {
+      "videos": 64,
+      "measured_frames": 1536,
+      "any_hand": 0.7493489583333334,
+      "expected_count": 0.583984375,
+      "expected_stored_slots": 0.583984375,
+      "two_hands_in_bilateral_classes": 0.2765151515151515,
+      "no_hand_videos": 5,
+      "slot_collisions": 5,
+      "median_inference_ms": 16.75420001265593,
+      "processed_frames": 3979
+    }
+  },
+  "baseline_full": {
+    "train": {
+      "videos": 64,
+      "measured_frames": 1536,
+      "any_hand": 0.8020833333333334,
+      "expected_count": 0.6139322916666666,
+      "expected_stored_slots": 0.6080729166666666,
+      "two_hands_in_bilateral_classes": 0.2935606060606061,
+      "no_hand_videos": 1,
+      "slot_collisions": 29,
+      "median_inference_ms": 36.87240001454484,
+      "processed_frames": 1536
+    },
+    "validation": {
+      "videos": 64,
+      "measured_frames": 1536,
+      "any_hand": 0.671875,
+      "expected_count": 0.4967447916666667,
+      "expected_stored_slots": 0.4947916666666667,
+      "two_hands_in_bilateral_classes": 0.17234848484848486,
+      "no_hand_videos": 5,
+      "slot_collisions": 7,
+      "median_inference_ms": 37.21664998738561,
+      "processed_frames": 1536
+    }
+  }
+}
